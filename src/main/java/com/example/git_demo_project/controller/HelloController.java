@@ -14,4 +14,9 @@ public class HelloController {
         return "Hello Prashant Mahajan";
     }
 
+    @GetMapping("/bye")
+    public String bye(){
+        return "Bye Git!";
+    }
+
 }
